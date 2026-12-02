@@ -1,0 +1,82 @@
+{
+  "sidebar": {
+    "overview": "Overview",
+    "sellers": "Seller Intelligence",
+    "health": "API Health Center",
+    "alerts": "Alerts & Investigations",
+    "events": "Event Explorer",
+    "ingestion": "Data Ingestion",
+    "policies": "Policies & Quotas",
+    "analytics": "Analytics & BI",
+    "aiAssistant": "AI Assistant",
+    "reports": "Reports",
+    "settings": "Organization Settings",
+    "help": "Help Center",
+    "profile": "Profile & Security",
+    "signOut": "Sign Out"
+  },
+  "demo": {
+    "bannerTitle": "Interactive Live Demo Sandbox",
+    "bannerSubtitle": "Isolated fictional booking & experience-management environment (28 sellers). Changes stay in your browser session and never affect real organizations.",
+    "scenarioLabel": "Active Scenario",
+    "resetDemo": "Reset Demo",
+    "resetDone": "Demo dataset reset to clean baseline.",
+    "createRealAccount": "Create Real Workspace",
+    "scenarios": {
+      "normal_operations": {
+        "label": "Normal API Operations",
+        "description": "Balanced traffic across 28 fictional tour, museum, and boat operators with nominal error rates."
+      },
+      "high_traffic": {
+        "label": "High API Traffic",
+        "description": "Peak weekend booking surge increasing availability and reservation volume by 2.6x."
+      },
+      "bulk_data_sync": {
+        "label": "Bulk Data Synchronization",
+        "description": "Large catalog and availability pagination sweep triggered by an OTA partner connector."
+      },
+      "auth_problems": {
+        "label": "Authentication Problems",
+        "description": "Repeated HTTP 401/403 failures after a misconfigured credential rotation on 3 sellers."
+      },
+      "rate_limit_simulation": {
+        "label": "Rate Limit Simulation",
+        "description": "High-frequency burst polling crossing RPM and daily quota thresholds across multiple endpoints."
+      },
+      "seller_investigation": {
+        "label": "Seller Investigation",
+        "description": "Focused anomaly profile on Riviera Boat Charters (+185% availability requests) ready for team review."
+      },
+      "integration_health_issue": {
+        "label": "Integration Health Issue",
+        "description": "Elevated P95 latency, HTTP 502/503 responses, and webhook delivery failures on partner connectors."
+      }
+    }
+  },
+  "kpis": {
+    "totalRequests": "Total API Requests",
+    "activeConsumers": "Active API Consumers",
+    "connectedSellers": "Connected Sellers",
+    "successRate": "Success Rate",
+    "errorRate": "Error Rate",
+    "p95Latency": "P95 Response Time",
+    "openAlerts": "Open Alerts",
+    "activeIntegrations": "Active Integrations"
+  },
+  "charts": {
+    "requestsOverTime": "API Requests Over Time",
+    "errorRateTrends": "Error Rate Trends",
+    "usageByCategory": "API Usage by Category",
+    "topConsumers": "Top API Consumers",
+    "responseLatency": "Response Latency (P50 / P95)",
+    "quotaUtilization": "Quota Utilization",
+    "endpointActivity": "Top Endpoint Activity",
+    "securityEvents": "Security & Auth Event Trends"
+  },
+  "executiveSummary": {
+    "title": "Evidence-Backed Executive Summary",
+    "subtitle": "Calculated deterministically from stored telemetry in the selected window",
+    "viewEvidence": "Inspect Underlying Evidence",
+    "evidenceDrawerTitle": "Supporting Telemetry Evidence"
+  }
+}

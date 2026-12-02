@@ -1,0 +1,177 @@
+{
+  "sellers": {
+    "title": "Centre d'intelligence API Vendeurs",
+    "subtitle": "Surveillez les usages API autorisés, la santé des intégrations, les quotas et les anomalies de chaque vendeur.",
+    "searchPlaceholder": "Rechercher un vendeur, ID ou secteur…",
+    "allStatuses": "Tous les statuts",
+    "allCategories": "Tous les secteurs",
+    "saveFilter": "Enregistrer le filtre",
+    "columns": {
+      "seller": "Vendeur",
+      "status": "Statut API",
+      "clientType": "Type de client",
+      "integrations": "Intégrations",
+      "version": "Version API",
+      "requests": "Requêtes API",
+      "lastActivity": "Dernière activité",
+      "successRate": "Taux de succès",
+      "quotaUsage": "Utilisation quota",
+      "alerts": "Alertes",
+      "health": "Santé"
+    },
+    "tabs": {
+      "overview": "Vue d'ensemble",
+      "activity": "Activité API",
+      "features": "Usages fonctionnels",
+      "connections": "Connexions API",
+      "health": "Santé technique",
+      "alerts": "Alertes",
+      "investigations": "Enquêtes",
+      "notes": "Notes internes",
+      "policies": "Politiques & Quotas",
+      "reports": "Rapports"
+    },
+    "interpretation": {
+      "title": "Interprétation métier",
+      "observed": "Ce qui a été observé",
+      "whyMatters": "Pourquoi c'est important",
+      "explanations": "Explications possibles",
+      "evidence": "Événements justificatifs",
+      "nextSteps": "Prochaines étapes recommandées",
+      "disclaimer": "Les observations automatisées synthétisent des tendances de télémétrie API et ne constituent pas une preuve de fraude ou de réplication logicielle."
+    }
+  },
+  "health": {
+    "title": "Centre de santé API",
+    "subtitle": "Fiabilité opérationnelle, percentiles de latence, fraîcheur d'ingestion et indicateurs explicables par vendeur.",
+    "platformTab": "Santé de la plateforme",
+    "sellersTab": "Santé des intégrations vendeurs",
+    "telemetryNotice": "Les métriques de santé proviennent de la télémétrie des requêtes API observées. Aucune disponibilité synthétique externe n'est fabriquée.",
+    "scoreExplanation": "Score de santé explicable de 0 à 100 (affiché uniquement lorsque le volume de requêtes est suffisant ; jamais utilisé comme preuve de fraude ou de départ client).",
+    "factors": {
+      "successWeight": "Taux de succès (40 %)",
+      "latencyWeight": "Latence P95 (25 %)",
+      "authWeight": "Fiabilité d'auth. (20 %)",
+      "webhookWeight": "Stabilité webhooks (15 %)"
+    }
+  },
+  "alerts": {
+    "title": "Alertes intelligentes et enquêtes",
+    "subtitle": "Explications d'anomalies en langage clair appuyées sur la télémétrie enregistrée, notes collaboratives et historique d'audit.",
+    "runDetection": "Lancer l'analyse d'anomalies",
+    "sections": {
+      "what": "Que s'est-il passé ?",
+      "why": "Pourquoi cette détection ?",
+      "evidence": "Quelles preuves l'étayent ?",
+      "explanations": "Quelles peuvent être les causes ?",
+      "actions": "Que devrions-nous faire ?"
+    },
+    "workflow": {
+      "status": "Statut de l'enquête",
+      "assignee": "Assigné à",
+      "unassigned": "Non assigné",
+      "addNote": "Ajouter une note d'enquête",
+      "notePlaceholder": "Consignez vos constats, échanges avec le partenaire ou décisions prises...",
+      "saveNote": "Enregistrer la note",
+      "editNote": "Modifier la note",
+      "history": "Notes d'enquête et historique"
+    }
+  },
+  "policies": {
+    "title": "Politiques API et simulateur de quotas",
+    "subtitle": "Configurez des limites de débit, quotas et règles d'accès, puis simulez leur impact historique exact avant tout changement.",
+    "safetyBanner": "Évaluateur local et simulateur historique : les simulations mesurent l'impact exact sur les événements enregistrés. Aucune passerelle externe n'est bloquée automatiquement et aucun client n'est suspendu par l'IA.",
+    "createPolicy": "Créer un brouillon de politique",
+    "runSimulation": "Lancer une simulation historique",
+    "simulateButton": "Simuler sur les événements historiques",
+    "approvalRequired": "Une approbation humaine explicite est requise avant d'activer une version (évaluateur local).",
+    "approveVersion": "Approuver la version",
+    "types": {
+      "rpm": "Requêtes par minute (RPM)",
+      "rph": "Requêtes par heure (RPH)",
+      "daily_quota": "Quota quotidien de requêtes",
+      "monthly_quota": "Quota mensuel de requêtes",
+      "endpoint_limit": "Limite par endpoint",
+      "burst_protection": "Protection contre les rafales",
+      "concurrency": "Limite de requêtes simultanées",
+      "credential_permission": "Permissions d'identifiants",
+      "export_restriction": "Restriction d'export",
+      "access_scope": "Restriction de périmètre d'accès",
+      "exception": "Politique d'exception"
+    },
+    "results": {
+      "evaluated": "Requêtes évaluées",
+      "exceeded": "Requêtes en dépassement",
+      "consumers": "Consommateurs impactés",
+      "sellers": "Vendeurs impactés",
+      "disruption": "Perturbation estimée"
+    }
+  },
+  "ingestion": {
+    "title": "Ingestion de données et Connecteur API Universel",
+    "subtitle": "Importez des journaux CSV, JSON ou JSONL, configurez des webhooks authentifiés et gérez vos règles de classification.",
+    "uploadTab": "Import de fichiers (CSV / JSON / JSONL)",
+    "webhookTab": "Webhook authentifié",
+    "connectorsTab": "Assistant Connecteur Universel",
+    "rulesTab": "Règles de classification",
+    "jobsTab": "Historique des imports",
+    "secretNotice": "Les clés API, en-têtes Authorization, jetons Bearer et mots de passe sont automatiquement masqués avant enregistrement.",
+    "supportedNote": "Opérationnel aujourd'hui : import CSV, JSON, JSONL, Webhook authentifié et générateur synthétique. Les exportateurs cloud externes sont explicitement indiqués comme Non pris en charge tant qu'ils ne sont pas configurés."
+  },
+  "events": {
+    "title": "Explorateur d'événements API",
+    "subtitle": "Consultez les événements normalisés, classifiés et expurgés de tout secret avec attribution distincte du consommateur API et du vendeur.",
+    "searchPlaceholder": "Filtrer par endpoint, ID de corrélation, vendeur ou consommateur..."
+  },
+  "analytics": {
+    "title": "Analyses et Business Intelligence",
+    "subtitle": "Tendances d'usage, adoption vendeurs, popularité des endpoints, schémas d'erreurs et répartition des quotas issus des données réelles."
+  },
+  "ai": {
+    "title": "Assistant d'intelligence IA",
+    "subtitle": "Posez vos questions opérationnelles, vendeurs, sécurité ou quotas en vous appuyant strictement sur les requêtes cloisonnées de votre organisation.",
+    "inputPlaceholder": "Interrogez sur les vendeurs les plus actifs, une alerte, une hausse d'erreurs, les quotas ou un rapport direction...",
+    "askButton": "Analyser",
+    "providerBadge": "Moteur",
+    "safetyNote": "Toutes les statistiques proviennent de requêtes déterministes isolées par organisation. Les champs de logs non fiables sont nettoyés contre l'injection de prompt. Aucun chiffre n'est inventé.",
+    "quickPrompts": [
+      "Quels vendeurs ont le plus utilisé l'API cette semaine ?",
+      "Explique l'alerte ouverte la plus critique.",
+      "Pourquoi les erreurs API ont-elles augmenté ?",
+      "Quelles intégrations approchent de leur quota ?",
+      "Montre les activités inhabituelles de disponibilité ou réservation.",
+      "Génère un rapport synthétique pour la direction."
+    ],
+    "sections": {
+      "summary": "Synthèse",
+      "evidence": "Preuves vérifiées",
+      "impact": "Impact opérationnel",
+      "explanations": "Explications possibles",
+      "actions": "Actions recommandées",
+      "limitations": "Confiance et limites"
+    }
+  },
+  "reports": {
+    "title": "Rapports et exports exécutifs",
+    "subtitle": "Générez des rapports bilingues appuyés sur les preuves pour la direction, la santé vendeurs, la sécurité et les quotas.",
+    "generate": "Générer et télécharger"
+  },
+  "settings": {
+    "title": "Paramètres d'organisation",
+    "subtitle": "Gérez les informations de l'espace, les rôles d'équipe, les invitations, la rétention RGPD, les métadonnées d'abonnement, les notifications et les journaux d'audit.",
+    "tabs": {
+      "general": "Général & Rétention",
+      "team": "Équipe & Invitations",
+      "notifications": "Notifications",
+      "subscription": "Offre & Quotas",
+      "audit": "Journal d'audit"
+    },
+    "billingNotice": "Architecture d'abonnement prête pour une future intégration de paiement. Aucun encaissement n'est actif et aucun tarif commercial n'est inventé."
+  },
+  "docs": {
+    "title": "Centre d'aide et documentation",
+    "subtitle": "Guides clairs pour les équipes métier non techniques et documentation technique de référence pour les ingénieurs.",
+    "businessTab": "Guides utilisateur (Métier)",
+    "technicalTab": "Référence technique"
+  }
+}

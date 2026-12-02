@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none" role="img" aria-label="API Intelligence Hub Social Preview">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061230" />
+      <stop offset="55%" stop-color="#081A44" />
+      <stop offset="100%" stop-color="#0C255E" />
+    </linearGradient>
+    <radialGradient id="og-glow" cx="85%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#16D5F3" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#081A44" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="og-rib-a" x1="8" y1="50" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#155DFC" />
+      <stop offset="55%" stop-color="#087CFF" />
+      <stop offset="100%" stop-color="#16D5F3" />
+    </linearGradient>
+    <linearGradient id="og-rib-b" x1="56" y1="18" x2="14" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16D5F3" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#155DFC" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)" />
+  <rect width="1200" height="630" fill="url(#og-glow)" />
+  <g stroke="#16D5F3" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126" />
+    <line x1="0" y1="252" x2="1200" y2="252" />
+    <line x1="0" y1="378" x2="1200" y2="378" />
+    <line x1="0" y1="504" x2="1200" y2="504" />
+    <line x1="200" y1="0" x2="200" y2="630" />
+    <line x1="400" y1="0" x2="400" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="800" y1="0" x2="800" y2="630" />
+    <line x1="1000" y1="0" x2="1000" y2="630" />
+  </g>
+  <g transform="translate(96, 152) scale(2.1)">
+    <path d="M11.8 44.2 L9.5 42.9 A5.5 5.5 0 0 1 6.75 38.1 L6.75 23.6 A5.5 5.5 0 0 1 9.5 18.8 L29.25 7.4 A5.5 5.5 0 0 1 34.75 7.4 L49.4 15.85" stroke="url(#og-rib-a)" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M54.6 20.6 A5.5 5.5 0 0 1 57.25 25.3 L57.25 40.4 A5.5 5.5 0 0 1 54.5 45.2 L34.75 56.6 A5.5 5.5 0 0 1 29.25 56.6 L16.2 49.05" stroke="url(#og-rib-b)" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="20.4" y="37.2" width="4.8" height="9.4" rx="2.4" fill="#3B82F6" />
+    <rect x="29.6" y="31.8" width="4.8" height="14.8" rx="2.4" fill="#087CFF" />
+    <rect x="38.8" y="26.4" width="4.8" height="20.2" rx="2.4" fill="#16D5F3" />
+    <path d="M22.2 31.2 C26.4 30, 28.6 26.4, 32 25 C35.4 23.6, 38 21.8, 41.2 19.6" stroke="#16D5F3" stroke-width="2.1" stroke-linecap="round" />
+    <circle cx="22.2" cy="31.2" r="2.55" fill="#38BDF8" />
+    <circle cx="32" cy="25" r="2.85" fill="#16D5F3" />
+    <circle cx="32" cy="25" r="1.1" fill="#081A44" />
+    <circle cx="41.2" cy="19.6" r="2.55" fill="#F8FAFF" />
+  </g>
+  <text x="262" y="232" font-family="Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" letter-spacing="-0.025em"><tspan font-weight="700" fill="#F8FAFF">API</tspan><tspan dx="16" font-weight="500" fill="#CBD5E1">Intelligence Hub</tspan></text>
+  <text x="96" y="365" font-family="Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="600" fill="#F8FAFF">Understand Every API Interaction. Act With Confidence.</text>
+  <text x="96" y="422" font-family="Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400" fill="#94A3B8">API Observability · Seller Intelligence · Operational Health · Anomaly Detection · Policy Simulation</text>
+  <rect x="96" y="486" width="212" height="6" rx="3" fill="#155DFC" />
+  <rect x="318" y="486" width="110" height="6" rx="3" fill="#087CFF" />
+  <rect x="438" y="486" width="64" height="6" rx="3" fill="#16D5F3" />
+</svg>

@@ -1,0 +1,254 @@
+{
+  "hero": {
+    "eyebrow": "Enterprise API Observability & Seller Intelligence",
+    "headline": "Understand Every API Interaction. Act With Confidence.",
+    "subheadline": "Transform complex API activity into clear intelligence. Monitor integrations, understand customer usage, detect anomalies, and manage API policies from one powerful platform.",
+    "primaryCta": "Get Started",
+    "secondaryCta": "Try Live Demo",
+    "trustLine": "No account required for the live interactive demo · Tenant-isolated PostgreSQL architecture · English & French"
+  },
+  "flow": {
+    "title": "Live Telemetry Intelligence Pipeline",
+    "subtitle": "Click any stage to inspect how raw API traffic becomes plain-language intelligence",
+    "stages": {
+      "consumers": {
+        "title": "API Consumers",
+        "caption": "Sellers, OTAs & partner apps",
+        "detail": "Distinguishes the API client making each call from the seller whose resources are accessed — preventing misattribution on multi-seller integrations."
+      },
+      "events": {
+        "title": "API Events",
+        "caption": "Normalized & secret-redacted",
+        "detail": "Ingests CSV, JSON, JSONL, or authenticated webhooks. Redacts bearer tokens and API keys automatically before persistence."
+      },
+      "engine": {
+        "title": "Intelligence Engine",
+        "caption": "Classify, baseline & detect",
+        "detail": "Deterministic 14-category endpoint classification paired with rolling statistical baselines and configurable anomaly rules."
+      },
+      "actions": {
+        "title": "Insights & Actions",
+        "caption": "Alerts, notes & policy simulation",
+        "detail": "Clear 5-part explanations, shared team investigations, and historical quota simulations without guesswork."
+      }
+    }
+  },
+  "problem": {
+    "eyebrow": "The Problem",
+    "title": "Raw API logs bury business reality in technical noise",
+    "subtitle": "Engineering sees millions of HTTP lines. Customer Success, Support, Product, and Security teams still cannot answer basic operational questions.",
+    "cards": [
+      {
+        "title": "Fragmented Visibility Across Sellers",
+        "description": "HTTP logs show IP addresses and token IDs, rarely clarifying which customer integration is active, degraded, or approaching contractual limits."
+      },
+      {
+        "title": "Cryptic Alerts Without Business Context",
+        "description": "Generic threshold alarms fire during normal catalog syncs while gradual credential misuse or silent webhook failures go unnoticed."
+      },
+      {
+        "title": "Risky Policy Changes Without Simulation",
+        "description": "Tightening rate limits or daily quotas in the dark risks disrupting healthy partners and generating avoidable support escalations."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "How It Works",
+    "title": "Five structured stages from raw events to confident decisions",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Connect",
+        "description": "Upload CSV, JSON, or JSONL log exports or configure an authenticated webhook ingestion endpoint."
+      },
+      {
+        "num": "02",
+        "title": "Collect",
+        "description": "Validate payloads, strip secrets and tokens, deduplicate records, and track every ingestion job."
+      },
+      {
+        "num": "03",
+        "title": "Analyze",
+        "description": "Map endpoints into 14 operational categories and separate API client identities from accessed sellers."
+      },
+      {
+        "num": "04",
+        "title": "Detect",
+        "description": "Compare live volume, error ratios, and latency against rolling historical baselines to surface real anomalies."
+      },
+      {
+        "num": "05",
+        "title": "Act",
+        "description": "Investigate with shared internal notes, review evidence-backed summaries, and simulate rate-limit policies safely."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Platform Capabilities",
+    "title": "Built for engineers, immediately clear to business teams",
+    "subtitle": "Every technical signal is paired with verifiable evidence and plain-language context.",
+    "items": [
+      {
+        "title": "Seller API Intelligence Center",
+        "description": "Track every authorized seller across 8 explicit activity states, 10 deep profile tabs, feature adoption, and plain-language usage interpretations."
+      },
+      {
+        "title": "Explainable API Health Center",
+        "description": "Inspect platform and per-seller latency percentiles (P50/P95/P99), error distributions, and documented 0–100 health scores with Insufficient Data safeguards."
+      },
+      {
+        "title": "Hybrid Anomaly Detection",
+        "description": "Combine deterministic rules with statistical rolling baselines and batch-sync awareness to catch volume spikes, auth failures, and pagination loops."
+      },
+      {
+        "title": "Structured Investigation Workflows",
+        "description": "Every alert explains what happened, why it triggered, supporting evidence, possible explanations, and next steps — with persistent team notes."
+      },
+      {
+        "title": "Historical Policy & Quota Simulator",
+        "description": "Test RPM, RPH, daily, monthly, and endpoint quotas against actual stored events to quantify disruption before proposing policy changes."
+      },
+      {
+        "title": "Evidence-Backed AI Assistant",
+        "description": "Ask natural-language questions in English or French backed strictly by tenant-scoped deterministic queries — with full functionality even without an external AI key."
+      }
+    ]
+  },
+  "sellerPreview": {
+    "eyebrow": "Seller Intelligence",
+    "title": "Know how every customer integration actually behaves",
+    "subtitle": "See active connections, category mix, quota consumption, and integration health for every seller without digging through raw log files.",
+    "exampleLabel": "Example Business Interpretation (Demo Data)",
+    "exampleHeadline": "Riviera Boat Charters increased availability API requests by 185% compared with its previous 7-day average.",
+    "exampleObserved": "Observed: 6,140 requests on GET /v2/availability over 24 hours vs. 2,150 baseline.",
+    "exampleReasons": "Possible explanations: New OTA channel sync, seasonal catalog refresh, or misconfigured polling interval.",
+    "exampleAction": "Recommended next step: Review integration polling schedule with the partner technical contact."
+  },
+  "alertPreview": {
+    "eyebrow": "Intelligent Alerts",
+    "title": "Alerts anyone on your team can understand in seconds",
+    "subtitle": "No cryptic stack traces or opaque anomaly scores. Every alert follows a clear five-part structure grounded in real stored events.",
+    "badge": "High Severity · Open",
+    "alertTitle": "Repeated Authentication Failures on Pricing Endpoint",
+    "what": "What happened?",
+    "whatText": "Partner connector 'Nordic Pass Aggregator' recorded 148 HTTP 401/403 responses in 30 minutes across 3 authorized sellers.",
+    "why": "Why was this detected?",
+    "whyText": "Authentication error ratio reached 41.2%, exceeding the configured 10% threshold and 4.8x above the 7-day rolling baseline.",
+    "next": "What should we do?",
+    "nextText": "Verify recent key rotation status with the integrator and confirm credential scope mapping before taking corrective action."
+  },
+  "healthPreview": {
+    "eyebrow": "API Health Analytics",
+    "title": "Transparent operational health, never black-box scores",
+    "subtitle": "Every health score reveals its exact technical contributors and clearly reports 'Insufficient Data' when telemetry volume is too low.",
+    "metrics": {
+      "successRate": "Request Success Rate",
+      "p95Latency": "P95 Latency",
+      "authErrors": "Auth Failure Ratio",
+      "freshness": "Ingestion Freshness"
+    },
+    "caveat": "Request-level telemetry measures observed API outcomes accurately and does not fabricate external synthetic uptime percentages."
+  },
+  "policyPreview": {
+    "eyebrow": "Policy Management & Simulation",
+    "title": "Simulate rate limits against historical data before changing a single rule",
+    "subtitle": "Quantify exactly how many requests, consumers, and sellers would have been affected under proposed RPM, hourly, daily, or endpoint-specific policies.",
+    "prompt": "Simulation Question",
+    "question": "If a maximum of 120 requests/minute were applied to /v2/availability, how many observed requests would have exceeded the limit?",
+    "statExceeded": "Exceeded Requests",
+    "statConsumers": "Affected Consumers",
+    "statDisruption": "Estimated Disruption",
+    "safetyNote": "Local policy evaluator and historical simulator only — external gateway enforcement requires explicit integration and human approval."
+  },
+  "demoCta": {
+    "eyebrow": "Public Interactive Demo",
+    "title": "Explore the full application right now — zero signup required",
+    "subtitle": "Step into an isolated booking & experience-management sandbox featuring 28 fictional sellers, 7 live operational scenarios, interactive charts, investigation notes, and policy simulations.",
+    "cta": "Launch Live Demo",
+    "secondary": "Create Free Organization"
+  },
+  "securitySection": {
+    "eyebrow": "Security & Privacy By Design",
+    "title": "Built with strict tenant boundaries and honest security guarantees",
+    "subtitle": "We describe only the controls actually engineered into the platform — no invented certifications or unsupported claims.",
+    "items": [
+      {
+        "title": "Strict Multi-Tenant Isolation",
+        "description": "Every database query and API handler enforces authenticated organization membership and server-side RBAC across 5 distinct roles."
+      },
+      {
+        "title": "Automatic Credential Redaction",
+        "description": "Authorization headers, bearer tokens, API keys, and passwords are scrubbed during log normalization before storage."
+      },
+      {
+        "title": "Cryptographic Session & Password Handling",
+        "description": "Passwords use salted scrypt hashing with timing-safe verification; sessions use hashed opaque HttpOnly cookies."
+      },
+      {
+        "title": "GDPR-Conscious Controls & Demo Isolation",
+        "description": "Configurable retention periods, audit trails, data export/deletion workflows, and strict separation between demo sandboxes and customer tenants."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Frequently Asked Questions",
+    "title": "Clear answers for technical and non-technical teams",
+    "items": [
+      {
+        "q": "Can non-technical Customer Success or Product managers use API Intelligence Hub?",
+        "a": "Yes. Every dashboard view, seller profile, and alert translates HTTP telemetry into plain-language summaries explaining what happened, why it matters, and recommended next steps."
+      },
+      {
+        "q": "How do I try the platform before connecting real API logs?",
+        "a": "Click 'Try Live Demo' to explore a completely isolated booking and experience-management sandbox with 28 fictional sellers and 7 switchable operational scenarios. No account or credentials are needed."
+      },
+      {
+        "q": "Which log ingestion methods work today?",
+        "a": "CSV upload, JSON upload, JSONL upload, authenticated webhook ingestion, and the synthetic demo generator are fully working. External cloud connectors (AWS CloudWatch, Datadog, GCP Logging, Loki, Elastic, OpenTelemetry) are transparently labeled as roadmap integrations until configured."
+      },
+      {
+        "q": "Does policy simulation automatically block my customers' API traffic?",
+        "a": "No. Policy simulations run strictly against stored historical events in a local evaluator. The platform never automatically blocks or suspends external customer traffic."
+      },
+      {
+        "q": "Does the AI assistant require an external LLM API key?",
+        "a": "No. You can optionally configure Gemini or an OpenAI-compatible provider, and when no external key is set the platform operates with a full deterministic evidence-backed intelligence engine."
+      },
+      {
+        "q": "How is organization data kept separate between tenants?",
+        "a": "Every tenant table is scoped by organization_id and protected by server-side authentication and role-based permission checks. Cross-organization requests are rejected with HTTP 403/404."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Turn API complexity into operational clarity",
+    "subtitle": "Explore the interactive demo immediately or create your isolated organization workspace in under two minutes.",
+    "primary": "Get Started",
+    "secondary": "Try Live Demo"
+  },
+  "footer": {
+    "description": "Enterprise API observability, seller intelligence, operational health analytics, and policy governance — built for engineering, security, product, and customer teams.",
+    "productCol": "Platform",
+    "resourcesCol": "Resources",
+    "legalCol": "Trust & Legal",
+    "privacy": "Privacy Policy",
+    "legal": "Legal Notice",
+    "copyright": "© {year} API Intelligence Hub. All rights reserved."
+  },
+  "subpages": {
+    "productTitle": "One Unified Platform for API Observability & Governance",
+    "productSubtitle": "Connect your API telemetry, understand seller integrations, investigate anomalies collaboratively, and simulate quota policies before enforcing changes.",
+    "featuresTitle": "Every Capability Built for Operational Clarity",
+    "featuresSubtitle": "Deep technical telemetry paired with plain-language context for cross-functional SaaS teams.",
+    "solutionsTitle": "Tailored Workflows Across Your Organization",
+    "solutionsSubtitle": "From booking and ticketing marketplaces to B2B SaaS API platforms, every team gets the answers they need.",
+    "howItWorksTitle": "How API Intelligence Hub Processes Telemetry",
+    "howItWorksSubtitle": "A deterministic, auditable data pipeline from raw event ingestion to actionable intelligence.",
+    "securityTitle": "Security Architecture, Privacy & Tenant Isolation",
+    "securitySubtitle": "Transparent documentation of the exact security mechanisms implemented in API Intelligence Hub.",
+    "contactTitle": "Contact & Support Configuration",
+    "contactSubtitle": "Have questions about onboarding, ingestion connectors, or enterprise deployment? Reach out below.",
+    "privacyTitle": "Privacy Policy & Data Handling",
+    "legalTitle": "Legal Notice & Usage Terms"
+  }
+}

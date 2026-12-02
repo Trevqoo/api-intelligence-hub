@@ -1,0 +1,254 @@
+{
+  "hero": {
+    "eyebrow": "Observabilité API Entreprise & Intelligence Vendeurs",
+    "headline": "Comprenez chaque interaction API. Agissez en toute confiance.",
+    "subheadline": "Transformez des activités API complexes en informations claires. Surveillez vos intégrations, comprenez les usages de vos clients, détectez les anomalies et gérez vos règles API depuis une plateforme intelligente.",
+    "primaryCta": "Commencer",
+    "secondaryCta": "Essayer la démo",
+    "trustLine": "Aucun compte requis pour la démo interactive · Architecture PostgreSQL multi-tenant isolée · Anglais & Français"
+  },
+  "flow": {
+    "title": "Chaîne d'intelligence télémétrique en direct",
+    "subtitle": "Cliquez sur chaque étape pour voir comment le trafic API brut devient une information exploitable",
+    "stages": {
+      "consumers": {
+        "title": "Consommateurs API",
+        "caption": "Vendeurs, OTA et partenaires",
+        "detail": "Distingue le client API qui exécute l'appel du vendeur dont les ressources sont consultées, évitant toute confusion sur les intégrations multi-vendeurs."
+      },
+      "events": {
+        "title": "Événements API",
+        "caption": "Normalisés et expurgés",
+        "detail": "Importe des fichiers CSV, JSON, JSONL ou des webhooks authentifiés. Masque automatiquement les jetons et clés API avant tout stockage."
+      },
+      "engine": {
+        "title": "Moteur d'intelligence",
+        "caption": "Classification et détection",
+        "detail": "Classification déterministe en 14 catégories associée à des lignes de base statistiques glissantes et des règles d'anomalie configurables."
+      },
+      "actions": {
+        "title": "Analyses et actions",
+        "caption": "Alertes, notes et simulations",
+        "detail": "Explications structurées en 5 points, enquêtes collaboratives et simulations historiques de quotas sans approximation."
+      }
+    }
+  },
+  "problem": {
+    "eyebrow": "Le Constat",
+    "title": "Les journaux API bruts masquent la réalité métier sous le bruit technique",
+    "subtitle": "Les équipes techniques voient des millions de lignes HTTP. Les équipes Succès Client, Support, Produit et Sécurité peinent toujours à répondre aux questions essentielles.",
+    "cards": [
+      {
+        "title": "Visibilité fragmentée par vendeur",
+        "description": "Les journaux HTTP affichent des adresses IP et des identifiants techniques sans indiquer clairement quel partenaire est actif, dégradé ou proche de son quota."
+      },
+      {
+        "title": "Alertes techniques sans contexte métier",
+        "description": "Les seuils statiques se déclenchent lors de synchronisations normales alors que les erreurs d'authentification répétées ou pannes de webhooks passent inaperçues."
+      },
+      {
+        "title": "Changements de règles sans simulation",
+        "description": "Durcir des limites de débit ou des quotas quotidiens à l'aveugle risque de perturber des intégrations légitimes et de générer des incidents clients évitables."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Fonctionnement",
+    "title": "Cinq étapes structurées, des journaux bruts aux décisions éclairées",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Connecter",
+        "description": "Importez des journaux CSV, JSON ou JSONL ou configurez un point d'entrée webhook authentifié."
+      },
+      {
+        "num": "02",
+        "title": "Collecter",
+        "description": "Validez les données, masquez les secrets, dédupliquez les événements et suivez chaque tâche d'import."
+      },
+      {
+        "num": "03",
+        "title": "Analyser",
+        "description": "Classez les appels dans 14 catégories fonctionnelles en distinguant clients API et vendeurs accédés."
+      },
+      {
+        "num": "04",
+        "title": "Détecter",
+        "description": "Comparez le volume, les taux d'erreur et la latence aux références historiques pour signaler les anomalies réelles."
+      },
+      {
+        "num": "05",
+        "title": "Agir",
+        "description": "Menez vos investigations avec des notes partagées, consultez les synthèses sourcées et simulez vos politiques API."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Capacités de la plateforme",
+    "title": "Conçue pour les ingénieurs, immédiatement claire pour les équipes métier",
+    "subtitle": "Chaque indicateur technique est accompagné de preuves vérifiables et d'explications accessibles.",
+    "items": [
+      {
+        "title": "Centre d'intelligence API Vendeurs",
+        "description": "Suivez chaque vendeur autorisé selon 8 statuts explicites, 10 onglets de profil détaillés, l'adoption des endpoints et des synthèses en langage clair."
+      },
+      {
+        "title": "Centre de santé API explicable",
+        "description": "Analysez les latences (P50/P95/P99), les taux d'erreur et un score de santé 0–100 documenté, avec statut « Données insuffisantes » lorsque le volume est trop faible."
+      },
+      {
+        "title": "Détection hybride des anomalies",
+        "description": "Combinez règles configurables et références statistiques glissantes pour repérer les pics de trafic, échecs d'authentification et boucles de pagination."
+      },
+      {
+        "title": "Workflows d'investigation structurés",
+        "description": "Chaque alerte détaille ce qui s'est passé, pourquoi elle a été détectée, les preuves associées, les causes possibles et les actions recommandées."
+      },
+      {
+        "title": "Simulateur historique de politiques et quotas",
+        "description": "Testez des limites par minute, heure, jour ou endpoint sur les événements enregistrés afin d'estimer l'impact réel avant toute modification."
+      },
+      {
+        "title": "Assistant IA appuyé sur les preuves",
+        "description": "Posez vos questions en français ou en anglais à partir de requêtes déterministes isolées par organisation, pleinement opérationnel même sans clé IA externe."
+      }
+    ]
+  },
+  "sellerPreview": {
+    "eyebrow": "Intelligence Vendeurs",
+    "title": "Comprenez le comportement réel de chaque intégration client",
+    "subtitle": "Visualisez les connexions actives, la répartition par catégorie, la consommation des quotas et la santé technique de chaque vendeur sans parcourir les logs bruts.",
+    "exampleLabel": "Exemple d'interprétation métier (Données de démo)",
+    "exampleHeadline": "Riviera Boat Charters a augmenté ses requêtes API de disponibilité de 185 % par rapport à sa moyenne des 7 jours précédents.",
+    "exampleObserved": "Observé : 6 140 requêtes sur GET /v2/availability en 24 h contre une base de 2 150.",
+    "exampleReasons": "Explications possibles : Nouvelle synchronisation OTA, actualisation saisonnière du catalogue ou intervalle de sondage mal configuré.",
+    "exampleAction": "Action recommandée : Vérifier la fréquence de synchronisation avec le contact technique du partenaire."
+  },
+  "alertPreview": {
+    "eyebrow": "Alertes intelligentes",
+    "title": "Des alertes compréhensibles en quelques secondes par toute l'équipe",
+    "subtitle": "Fini les traces cryptiques ou les scores opaques. Chaque alerte suit une structure claire en cinq parties appuyée sur des événements vérifiés.",
+    "badge": "Sévérité élevée · Ouverte",
+    "alertTitle": "Échecs répétés d'authentification sur l'endpoint Tarification",
+    "what": "Que s'est-il passé\u00A0?",
+    "whatText": "Le connecteur partenaire « Nordic Pass Aggregator » a généré 148 réponses HTTP 401/403 en 30 minutes sur 3 vendeurs autorisés.",
+    "why": "Pourquoi cette détection\u00A0?",
+    "whyText": "Le taux d'erreurs d'authentification a atteint 41,2\u00A0%, dépassant le seuil configuré de 10\u00A0% et 4,8x la moyenne glissante sur 7 jours.",
+    "next": "Action recommandée",
+    "nextText": "Vérifier l'état d'une rotation récente des clés avec l'intégrateur et confirmer les permissions accordées avant toute action corrective."
+  },
+  "healthPreview": {
+    "eyebrow": "Santé opérationnelle API",
+    "title": "Une santé opérationnelle transparente, jamais une boîte noire",
+    "subtitle": "Chaque score de santé affiche ses facteurs techniques précis et indique clairement « Données insuffisantes » lorsque la télémétrie est limitée.",
+    "metrics": {
+      "successRate": "Taux de succès des requêtes",
+      "p95Latency": "Latence P95",
+      "authErrors": "Taux d'échecs d'auth.",
+      "freshness": "Fraîcheur d'ingestion"
+    },
+    "caveat": "La télémétrie par requête mesure fidèlement les résultats API observés et ne fabrique pas de disponibilité synthétique externe."
+  },
+  "policyPreview": {
+    "eyebrow": "Gestion et simulation des politiques",
+    "title": "Simulez vos limites de débit sur l'historique avant tout changement",
+    "subtitle": "Mesurez avec précision combien de requêtes, consommateurs et vendeurs auraient été concernés par une limite par minute, heure, jour ou endpoint.",
+    "prompt": "Question de simulation",
+    "question": "Si une limite de 120 requêtes/minute avait été appliquée à /v2/availability, combien de requêtes observées auraient dépassé le seuil ?",
+    "statExceeded": "Requêtes en dépassement",
+    "statConsumers": "Consommateurs impactés",
+    "statDisruption": "Perturbation estimée",
+    "safetyNote": "Évaluateur local et simulateur historique uniquement — l'application sur une passerelle externe requiert une intégration dédiée et une validation humaine."
+  },
+  "demoCta": {
+    "eyebrow": "Démo publique interactive",
+    "title": "Explorez l'application complète dès maintenant — sans inscription",
+    "subtitle": "Accédez à un bac à sable isolé dédié à une plateforme fictive de réservations et d'expériences avec 28 vendeurs, 7 scénarios opérationnels, des graphiques interactifs, des notes et des simulations.",
+    "cta": "Lancer la démo interactive",
+    "secondary": "Créer une organisation"
+  },
+  "securitySection": {
+    "eyebrow": "Sécurité et confidentialité dès la conception",
+    "title": "Cloisonnement strict entre organisations et transparence totale",
+    "subtitle": "Nous décrivons uniquement les protections réellement implémentées dans la plateforme — sans certifications inventées ni promesses infondées.",
+    "items": [
+      {
+        "title": "Isolation multi-tenant stricte",
+        "description": "Chaque requête base de données et endpoint vérifie l'appartenance à l'organisation et les permissions RBAC côté serveur sur 5 rôles dédiés."
+      },
+      {
+        "title": "Masquage automatique des secrets",
+        "description": "Les en-têtes d'autorisation, jetons Bearer, clés API et mots de passe sont automatiquement expurgés lors de la normalisation."
+      },
+      {
+        "title": "Sessions et mots de passe sécurisés",
+        "description": "Les mots de passe utilisent scrypt avec sel aléatoire et comparaison à temps constant ; les sessions reposent sur des cookies HttpOnly hachés."
+      },
+      {
+        "title": "Contrôles RGPD et isolation de la démo",
+        "description": "Durée de rétention configurable, journaux d'audit, export/suppression de données et séparation totale entre l'environnement de démo et les organisations clientes."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions fréquentes",
+    "title": "Des réponses claires pour les équipes techniques et métier",
+    "items": [
+      {
+        "q": "Les équipes Succès Client ou Produit peuvent-elles utiliser API Intelligence Hub sans expertise technique ?",
+        "a": "Oui. Chaque vue du tableau de bord, fiche vendeur et alerte traduit la télémétrie HTTP en synthèses claires expliquant ce qui s'est passé, l'impact et les prochaines étapes recommandées."
+      },
+      {
+        "q": "Comment tester la plateforme avant de connecter nos propres journaux API ?",
+        "a": "Cliquez sur « Essayer la démo » pour parcourir un environnement isolé de réservations et d'expériences comprenant 28 vendeurs fictifs et 7 scénarios commutables, sans créer de compte."
+      },
+      {
+        "q": "Quelles méthodes d'ingestion de logs fonctionnent dès aujourd'hui ?",
+        "a": "L'import CSV, JSON, JSONL, le webhook authentifié et le générateur synthétique de démo sont pleinement opérationnels. Les connecteurs cloud externes (CloudWatch, Datadog, GCP Logging, Loki, Elastic, OpenTelemetry) sont indiqués avec transparence comme non configurés."
+      },
+      {
+        "q": "La simulation de politique bloque-t-elle automatiquement le trafic API de nos clients ?",
+        "a": "Non. Les simulations s'exécutent uniquement sur vos événements historiques enregistrés via l'évaluateur local. La plateforme ne suspend jamais automatiquement un client."
+      },
+      {
+        "q": "L'assistant IA nécessite-t-il une clé API externe ?",
+        "a": "Non. Vous pouvez configurer Gemini ou un fournisseur compatible OpenAI en option ; sans clé externe, la plateforme fonctionne pleinement grâce à son moteur déterministe appuyé sur les données vérifiées."
+      },
+      {
+        "q": "Comment l'isolation des données entre organisations est-elle garantie ?",
+        "a": "Chaque table métier est cloisonnée par organization_id et protégée côté serveur par authentification et contrôle d'accès par rôle. Toute tentative d'accès inter-organisations est rejetée (HTTP 403/404)."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Transformez la complexité API en clarté opérationnelle",
+    "subtitle": "Explorez immédiatement la démo interactive ou créez votre espace d'organisation isolé en moins de deux minutes.",
+    "primary": "Commencer",
+    "secondary": "Essayer la démo"
+  },
+  "footer": {
+    "description": "Observabilité API entreprise, intelligence vendeurs, santé opérationnelle et gouvernance des politiques — conçue pour les équipes techniques, sécurité, produit et relation client.",
+    "productCol": "Plateforme",
+    "resourcesCol": "Ressources",
+    "legalCol": "Confiance & Mentions",
+    "privacy": "Confidentialité",
+    "legal": "Mentions légales",
+    "copyright": "© {year} API Intelligence Hub. Tous droits réservés."
+  },
+  "subpages": {
+    "productTitle": "Une plateforme unifiée d'observabilité et de gouvernance API",
+    "productSubtitle": "Connectez votre télémétrie API, comprenez les intégrations vendeurs, enquêtez collectivement sur les anomalies et simulez vos quotas avant tout déploiement.",
+    "featuresTitle": "Chaque fonctionnalité conçue pour la clarté opérationnelle",
+    "featuresSubtitle": "Une télémétrie technique rigoureuse associée à un contexte métier clair pour toutes vos équipes SaaS.",
+    "solutionsTitle": "Des parcours adaptés à chaque équipe de votre entreprise",
+    "solutionsSubtitle": "Des plateformes de réservation aux éditeurs SaaS B2B, chaque métier accède directement aux indicateurs utiles.",
+    "howItWorksTitle": "Comment API Intelligence Hub traite votre télémétrie",
+    "howItWorksSubtitle": "Un pipeline de données déterministe et auditable, de l'ingestion brute jusqu'aux actions recommandées.",
+    "securityTitle": "Architecture de sécurité, confidentialité et isolation",
+    "securitySubtitle": "Documentation transparente des mécanismes de protection effectivement implémentés dans API Intelligence Hub.",
+    "contactTitle": "Contact et configuration du support",
+    "contactSubtitle": "Des questions sur la mise en place, l'ingestion de logs ou le déploiement entreprise ? Contactez-nous ci-dessous.",
+    "privacyTitle": "Politique de confidentialité et gestion des données",
+    "legalTitle": "Mentions légales et conditions d'utilisation"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "sidebar": {
+    "overview": "Vue d'ensemble",
+    "sellers": "Intelligence Vendeurs",
+    "health": "Centre de santé API",
+    "alerts": "Alertes & Enquêtes",
+    "events": "Explorateur d'événements",
+    "ingestion": "Ingestion & Connecteurs",
+    "policies": "Politiques & Quotas",
+    "analytics": "Analyses & BI",
+    "aiAssistant": "Assistant IA",
+    "reports": "Rapports",
+    "settings": "Paramètres d'organisation",
+    "help": "Centre d'aide",
+    "profile": "Profil & Sécurité",
+    "signOut": "Déconnexion"
+  },
+  "demo": {
+    "bannerTitle": "Bac à sable de démo interactive",
+    "bannerSubtitle": "Environnement fictif isolé de réservations et d'expériences (28 vendeurs). Vos actions restent dans votre session de démo et n'affectent aucune organisation réelle.",
+    "scenarioLabel": "Scénario actif",
+    "resetDemo": "Réinitialiser la démo",
+    "resetDone": "La démo a été réinitialisée à son état initial.",
+    "createRealAccount": "Créer un vrai espace",
+    "scenarios": {
+      "normal_operations": {
+        "label": "Opérations API normales",
+        "description": "Trafic équilibré sur 28 opérateurs fictifs de visites, musées et croisières avec taux d'erreur nominaux."
+      },
+      "high_traffic": {
+        "label": "Trafic API élevé",
+        "description": "Pic de réservations de fin de semaine multipliant par 2,6x le volume sur les disponibilités."
+      },
+      "bulk_data_sync": {
+        "label": "Synchronisation massive de données",
+        "description": "Balayage paginé massif du catalogue et des disponibilités lancé par un connecteur OTA."
+      },
+      "auth_problems": {
+        "label": "Problèmes d'authentification",
+        "description": "Échecs répétés HTTP 401/403 suite à une rotation de clé mal configurée sur 3 vendeurs."
+      },
+      "rate_limit_simulation": {
+        "label": "Simulation de limite de débit",
+        "description": "Rafales haute fréquence franchissant les seuils par minute et les quotas journaliers."
+      },
+      "seller_investigation": {
+        "label": "Enquête vendeur ciblée",
+        "description": "Profil d'anomalie sur Riviera Boat Charters (+185 % sur les disponibilités) prêt à être examiné."
+      },
+      "integration_health_issue": {
+        "label": "Incident de santé d'intégration",
+        "description": "Latence P95 élevée, réponses HTTP 502/503 et échecs de livraison de webhooks sur des partenaires."
+      }
+    }
+  },
+  "kpis": {
+    "totalRequests": "Total requêtes API",
+    "activeConsumers": "Consommateurs actifs",
+    "connectedSellers": "Vendeurs connectés",
+    "successRate": "Taux de succès",
+    "errorRate": "Taux d'erreur",
+    "p95Latency": "Temps de réponse P95",
+    "openAlerts": "Alertes ouvertes",
+    "activeIntegrations": "Intégrations actives"
+  },
+  "charts": {
+    "requestsOverTime": "Requêtes API dans le temps",
+    "errorRateTrends": "Évolution du taux d'erreur",
+    "usageByCategory": "Usage API par catégorie",
+    "topConsumers": "Principaux consommateurs API",
+    "responseLatency": "Latence de réponse (P50 / P95)",
+    "quotaUtilization": "Consommation des quotas",
+    "endpointActivity": "Activité des principaux endpoints",
+    "securityEvents": "Événements de sécurité et d'authentification"
+  },
+  "executiveSummary": {
+    "title": "Synthèse exécutive appuyée sur les preuves",
+    "subtitle": "Calculée de manière déterministe à partir de la télémétrie enregistrée sur la période",
+    "viewEvidence": "Examiner les preuves sous-jacentes",
+    "evidenceDrawerTitle": "Preuves télémétriques associées"
+  }
+}

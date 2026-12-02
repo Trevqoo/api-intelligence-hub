@@ -1,0 +1,141 @@
+{
+  "brand": {
+    "name": "API Intelligence Hub",
+    "tagline": "Intelligent API Observability, Seller Intelligence & Policy Governance"
+  },
+  "nav": {
+    "home": "Home",
+    "product": "Product",
+    "features": "Features",
+    "solutions": "Solutions",
+    "howItWorks": "How It Works",
+    "security": "Security",
+    "documentation": "Documentation",
+    "contact": "Contact",
+    "signIn": "Sign In",
+    "getStarted": "Get Started",
+    "tryLiveDemo": "Try Live Demo",
+    "dashboard": "Dashboard",
+    "brandAssets": "Brand System"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "close": "Close",
+    "confirm": "Confirm",
+    "exportCsv": "Export CSV",
+    "exportJson": "Export JSON",
+    "exportReport": "Export Report",
+    "refresh": "Refresh",
+    "reset": "Reset",
+    "apply": "Apply",
+    "clearFilters": "Clear filters",
+    "search": "Search...",
+    "viewDetails": "View Details",
+    "viewEvidence": "View Evidence",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "copy": "Copy",
+    "copied": "Copied",
+    "download": "Download"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Toggle color theme"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "fr": "Français"
+  },
+  "dateRange": {
+    "24h": "Last 24 hours",
+    "7d": "Last 7 days",
+    "30d": "Last 30 days",
+    "90d": "Last 90 days",
+    "comparePrev": "Compare to previous period"
+  },
+  "roles": {
+    "ORG_ADMIN": "Organization Admin",
+    "SECURITY_ANALYST": "Security Analyst",
+    "TECHNICAL_ANALYST": "Technical Analyst",
+    "CUSTOMER_SUCCESS": "Customer Success",
+    "READ_ONLY_VIEWER": "Read-Only Viewer"
+  },
+  "sellerStatuses": {
+    "no_api_access": "No API Access",
+    "credentials_issued": "Credentials Issued",
+    "active": "Active",
+    "inactive": "Inactive",
+    "approaching_quota": "Approaching Quota",
+    "anomaly_detected": "Anomaly Detected",
+    "suspended": "Suspended",
+    "unknown_activity": "Unknown Activity"
+  },
+  "severities": {
+    "informational": "Informational",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "critical": "Critical"
+  },
+  "alertStatuses": {
+    "open": "Open",
+    "acknowledged": "Acknowledged",
+    "investigating": "Investigating",
+    "escalated": "Escalated",
+    "resolved": "Resolved",
+    "false_positive": "False Positive"
+  },
+  "categories": {
+    "authentication": "Authentication",
+    "authorization": "Authorization",
+    "reservations": "Reservations",
+    "availability": "Availability",
+    "pricing": "Pricing",
+    "products": "Products",
+    "inventory": "Inventory",
+    "customers": "Customers",
+    "orders": "Orders",
+    "payments": "Payments",
+    "webhooks": "Webhooks",
+    "configuration": "Configuration",
+    "data_export": "Data Export",
+    "unknown": "Unclassified"
+  },
+  "connectorStatuses": {
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "needs_configuration": "Needs Configuration",
+    "importing": "Importing",
+    "error": "Error",
+    "unsupported": "Unsupported"
+  },
+  "healthStatuses": {
+    "healthy": "Healthy",
+    "degraded": "Degraded",
+    "critical": "Critical",
+    "insufficient_data": "Insufficient Data"
+  },
+  "states": {
+    "emptyTitle": "No records match your filters",
+    "emptyDescription": "Try adjusting your search query, date window, or status filters.",
+    "errorTitle": "Unable to load data",
+    "errorDescription": "An unexpected issue occurred while loading this view. Please try again.",
+    "insufficientData": "Insufficient Data"
+  },
+  "pagination": {
+    "showing": "Showing {from}–{to} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {pages}"
+  }
+}

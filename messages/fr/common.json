@@ -1,0 +1,141 @@
+{
+  "brand": {
+    "name": "API Intelligence Hub",
+    "tagline": "Observabilité API intelligente, intelligence vendeurs et gouvernance des règles"
+  },
+  "nav": {
+    "home": "Accueil",
+    "product": "Produit",
+    "features": "Fonctionnalités",
+    "solutions": "Solutions",
+    "howItWorks": "Fonctionnement",
+    "security": "Sécurité",
+    "documentation": "Documentation",
+    "contact": "Contact",
+    "signIn": "Connexion",
+    "getStarted": "Commencer",
+    "tryLiveDemo": "Essayer la démo",
+    "dashboard": "Tableau de bord",
+    "brandAssets": "Identité visuelle"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "exportCsv": "Exporter CSV",
+    "exportJson": "Exporter JSON",
+    "exportReport": "Exporter le rapport",
+    "refresh": "Actualiser",
+    "reset": "Réinitialiser",
+    "apply": "Appliquer",
+    "clearFilters": "Effacer les filtres",
+    "search": "Rechercher...",
+    "viewDetails": "Voir les détails",
+    "viewEvidence": "Voir les preuves",
+    "back": "Retour",
+    "next": "Suivant",
+    "continue": "Continuer",
+    "submit": "Valider",
+    "loading": "Chargement...",
+    "copy": "Copier",
+    "copied": "Copié",
+    "download": "Télécharger"
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système",
+    "toggle": "Changer de thème"
+  },
+  "language": {
+    "label": "Langue",
+    "en": "English",
+    "fr": "Français"
+  },
+  "dateRange": {
+    "24h": "24 dernières heures",
+    "7d": "7 derniers jours",
+    "30d": "30 derniers jours",
+    "90d": "90 derniers jours",
+    "comparePrev": "Comparer à la période précédente"
+  },
+  "roles": {
+    "ORG_ADMIN": "Administrateur d'organisation",
+    "SECURITY_ANALYST": "Analyste sécurité",
+    "TECHNICAL_ANALYST": "Analyste technique",
+    "CUSTOMER_SUCCESS": "Succès client",
+    "READ_ONLY_VIEWER": "Lecteur seul"
+  },
+  "sellerStatuses": {
+    "no_api_access": "Sans accès API",
+    "credentials_issued": "Identifiants émis",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "approaching_quota": "Quota presque atteint",
+    "anomaly_detected": "Anomalie détectée",
+    "suspended": "Suspendu",
+    "unknown_activity": "Activité inconnue"
+  },
+  "severities": {
+    "informational": "Informatif",
+    "low": "Faible",
+    "medium": "Moyenne",
+    "high": "Élevée",
+    "critical": "Critique"
+  },
+  "alertStatuses": {
+    "open": "Ouverte",
+    "acknowledged": "Prise en compte",
+    "investigating": "En investigation",
+    "escalated": "Escaladée",
+    "resolved": "Résolue",
+    "false_positive": "Faux positif"
+  },
+  "categories": {
+    "authentication": "Authentification",
+    "authorization": "Autorisation",
+    "reservations": "Réservations",
+    "availability": "Disponibilités",
+    "pricing": "Tarification",
+    "products": "Produits",
+    "inventory": "Inventaire",
+    "customers": "Clients",
+    "orders": "Commandes",
+    "payments": "Paiements",
+    "webhooks": "Webhooks",
+    "configuration": "Configuration",
+    "data_export": "Export de données",
+    "unknown": "Non classifié"
+  },
+  "connectorStatuses": {
+    "connected": "Connecté",
+    "disconnected": "Déconnecté",
+    "needs_configuration": "Configuration requise",
+    "importing": "Import en cours",
+    "error": "Erreur",
+    "unsupported": "Non pris en charge"
+  },
+  "healthStatuses": {
+    "healthy": "Sain",
+    "degraded": "Dégradé",
+    "critical": "Critique",
+    "insufficient_data": "Données insuffisantes"
+  },
+  "states": {
+    "emptyTitle": "Aucun élément ne correspond à vos filtres",
+    "emptyDescription": "Essayez d'ajuster votre recherche, la période sélectionnée ou les filtres de statut.",
+    "errorTitle": "Impossible de charger les données",
+    "errorDescription": "Un problème inattendu est survenu lors du chargement de cette vue. Veuillez réessayer.",
+    "insufficientData": "Données insuffisantes"
+  },
+  "pagination": {
+    "showing": "Affichage de {from} à {to} sur {total}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "pageOf": "Page {page} sur {pages}"
+  }
+}

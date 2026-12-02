@@ -1,0 +1,177 @@
+{
+  "sellers": {
+    "title": "Seller API Intelligence Center",
+    "subtitle": "Monitor authorized API usage, integration health, quota consumption, and anomalies for every seller.",
+    "searchPlaceholder": "Search seller name, ID, or category...",
+    "allStatuses": "All Statuses",
+    "allCategories": "All Business Types",
+    "saveFilter": "Save Filter",
+    "columns": {
+      "seller": "Seller",
+      "status": "API Status",
+      "clientType": "Client Type",
+      "integrations": "Integrations",
+      "version": "API Version",
+      "requests": "API Requests",
+      "lastActivity": "Last Activity",
+      "successRate": "Success Rate",
+      "quotaUsage": "Quota Usage",
+      "alerts": "Alerts",
+      "health": "Health"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "activity": "API Activity",
+      "features": "Feature Usage",
+      "connections": "API Connections",
+      "health": "Health Analytics",
+      "alerts": "Alerts",
+      "investigations": "Investigations",
+      "notes": "Internal Notes",
+      "policies": "Policies & Quotas",
+      "reports": "Reports"
+    },
+    "interpretation": {
+      "title": "Business Interpretation",
+      "observed": "What was observed",
+      "whyMatters": "Why it matters",
+      "explanations": "Possible explanations",
+      "evidence": "Supporting events",
+      "nextSteps": "Recommended next steps",
+      "disclaimer": "Automated observations summarize API telemetry patterns and do not constitute proof of misconduct or unauthorized replication."
+    }
+  },
+  "health": {
+    "title": "API Health Center",
+    "subtitle": "Operational reliability, latency percentiles, ingestion freshness, and explainable seller health indicators.",
+    "platformTab": "Platform Health",
+    "sellersTab": "Seller Integration Health",
+    "telemetryNotice": "Health metrics are derived from observed API request telemetry. Synthetic external uptime probes are not fabricated.",
+    "scoreExplanation": "Explainable 0–100 Health Score (shown only when sufficient request volume is available; never used as evidence of fraud or churn).",
+    "factors": {
+      "successWeight": "Success Rate (40%)",
+      "latencyWeight": "P95 Latency (25%)",
+      "authWeight": "Auth Reliability (20%)",
+      "webhookWeight": "Webhook Stability (15%)"
+    }
+  },
+  "alerts": {
+    "title": "Intelligent Alerts & Investigations",
+    "subtitle": "Plain-language anomaly explanations backed by stored telemetry, collaborative notes, and audit history.",
+    "runDetection": "Run Anomaly Scan",
+    "sections": {
+      "what": "What happened?",
+      "why": "Why was this detected?",
+      "evidence": "What evidence supports it?",
+      "explanations": "What could explain it?",
+      "actions": "What should we do?"
+    },
+    "workflow": {
+      "status": "Investigation Status",
+      "assignee": "Assigned To",
+      "unassigned": "Unassigned",
+      "addNote": "Add Investigation Note",
+      "notePlaceholder": "Record findings, partner outreach details, or resolution decisions...",
+      "saveNote": "Save Note",
+      "editNote": "Edit Note",
+      "history": "Investigation Notes & Audit Trail"
+    }
+  },
+  "policies": {
+    "title": "API Policies & Quota Simulator",
+    "subtitle": "Design rate limits, quotas, and access policies, then simulate their exact historical impact before proposing changes.",
+    "safetyBanner": "Local Policy Evaluator & Historical Simulator: Simulations calculate exact impact against stored events. No external API gateway is blocked automatically, and no customer is suspended by AI.",
+    "createPolicy": "Create Policy Draft",
+    "runSimulation": "Run Historical Simulation",
+    "simulateButton": "Simulate Against Historical Events",
+    "approvalRequired": "Human approval required before marking a policy version Active (Local Evaluator).",
+    "approveVersion": "Approve Version",
+    "types": {
+      "rpm": "Requests per Minute (RPM)",
+      "rph": "Requests per Hour (RPH)",
+      "daily_quota": "Daily Request Quota",
+      "monthly_quota": "Monthly Request Quota",
+      "endpoint_limit": "Endpoint-Specific Limit",
+      "burst_protection": "Burst Protection",
+      "concurrency": "Concurrent Request Limit",
+      "credential_permission": "Credential Permissions",
+      "export_restriction": "Export Restriction",
+      "access_scope": "Access Scope Restriction",
+      "exception": "Exception Policy"
+    },
+    "results": {
+      "evaluated": "Evaluated Requests",
+      "exceeded": "Exceeded Limit",
+      "consumers": "Affected Consumers",
+      "sellers": "Affected Sellers",
+      "disruption": "Estimated Disruption"
+    }
+  },
+  "ingestion": {
+    "title": "Data Ingestion & Universal API Connector",
+    "subtitle": "Import CSV, JSON, or JSONL log files, configure authenticated webhooks, and inspect classification rules.",
+    "uploadTab": "File Upload (CSV / JSON / JSONL)",
+    "webhookTab": "Authenticated Webhook",
+    "connectorsTab": "Universal Connector Wizard",
+    "rulesTab": "Classification Rules",
+    "jobsTab": "Ingestion History",
+    "secretNotice": "API keys, Authorization headers, bearer tokens, and passwords are automatically redacted before persistence.",
+    "supportedNote": "Working today: CSV, JSON, JSONL upload, Authenticated Webhook, and Synthetic Generator. External cloud log exporters are explicitly marked Unsupported until configured."
+  },
+  "events": {
+    "title": "API Event Explorer",
+    "subtitle": "Inspect normalized, classified, secret-redacted API events with distinct API Consumer and Seller attribution.",
+    "searchPlaceholder": "Filter by endpoint, correlation ID, seller, or consumer..."
+  },
+  "analytics": {
+    "title": "Analytics & Business Intelligence",
+    "subtitle": "Usage trends, seller adoption, endpoint popularity, error patterns, and quota distribution grounded in stored telemetry."
+  },
+  "ai": {
+    "title": "AI Intelligence Assistant",
+    "subtitle": "Ask operational, seller, security, or quota questions backed strictly by tenant-scoped telemetry queries.",
+    "inputPlaceholder": "Ask about top sellers, alerts, error increases, quota usage, or request a management report...",
+    "askButton": "Analyze",
+    "providerBadge": "Engine",
+    "safetyNote": "All metrics come from deterministic tenant-scoped database queries. Untrusted log fields are sanitized against prompt injection. No statistics are invented.",
+    "quickPrompts": [
+      "Which sellers used the API most this week?",
+      "Explain the highest-severity open alert.",
+      "Why did API errors increase?",
+      "Which integrations are approaching their quota?",
+      "Show unusual availability or reservation API activity.",
+      "Generate a concise report for management."
+    ],
+    "sections": {
+      "summary": "Summary",
+      "evidence": "Verified Evidence",
+      "impact": "Operational Impact",
+      "explanations": "Possible Explanations",
+      "actions": "Recommended Actions",
+      "limitations": "Confidence & Limitations"
+    }
+  },
+  "reports": {
+    "title": "Reports & Executive Exports",
+    "subtitle": "Generate evidence-backed bilingual operational, seller health, security, and quota reports from live stored data.",
+    "generate": "Generate & Download"
+  },
+  "settings": {
+    "title": "Organization Settings",
+    "subtitle": "Manage workspace details, team roles, invitations, GDPR retention, subscription metadata, notifications, and audit logs.",
+    "tabs": {
+      "general": "General & Retention",
+      "team": "Team & Invitations",
+      "notifications": "Notifications",
+      "subscription": "Plan & Quotas",
+      "audit": "Audit Trail"
+    },
+    "billingNotice": "Billing architecture ready for future provider integration. No payment processing is active and no commercial pricing is invented."
+  },
+  "docs": {
+    "title": "Help Center & Documentation",
+    "subtitle": "Clear guides for non-technical business teams alongside technical reference documentation for engineers.",
+    "businessTab": "User Guides (Non-Technical)",
+    "technicalTab": "Technical Reference"
+  }
+}
