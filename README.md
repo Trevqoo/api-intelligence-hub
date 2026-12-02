@@ -16,6 +16,7 @@
   <a href="https://api-intelligence-hub.netlify.app"><img src="https://img.shields.io/badge/Live_Platform-api--intelligence--hub.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Live Platform" /></a>
   <a href="https://api-intelligence-hub.netlify.app/demo"><img src="https://img.shields.io/badge/Interactive_Demo-Zero_Signup-2563EB?style=for-the-badge" alt="Interactive Demo" /></a>
   <img src="https://img.shields.io/badge/Languages-EN%20|%20FR-7C3AED?style=for-the-badge" alt="Bilingual EN FR" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
 <p>
@@ -29,6 +30,22 @@
 </p>
 
 </div>
+
+---
+
+## Live Platform Preview
+
+<p align="center">
+  <a href="https://api-intelligence-hub.netlify.app/demo">
+    <img src="./docs/assets/interactive-demo-dashboard.png" alt="API Intelligence Hub — Interactive Observability Dashboard" width="100%" />
+  </a>
+</p>
+
+<details>
+<summary>View Public Landing & Telemetry Pipeline Preview</summary>
+<br />
+<img src="./docs/assets/platform-home.png" alt="API Intelligence Hub — Landing & Telemetry Pipeline" width="100%" />
+</details>
 
 ---
 
